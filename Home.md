@@ -11,5 +11,18 @@ The project consists of 3 milestones as followed:
 2. Milestone 2
 3. Milestone 3
 
+# **Wikidata Practice**
+
+`SELECT DISTINCT ?item ?itemLabel WHERE {
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
+  {
+    SELECT DISTINCT ?item WHERE {
+      ?item p:P17 ?statement0.
+      ?statement0 (ps:P17/(wdt:P279*)) wd:Q183.
+    }
+    LIMIT 100
+  }
+}`
+
 
 
