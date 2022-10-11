@@ -13,6 +13,8 @@ The project consists of 3 milestones as followed:
 
 # **Wikidata Practice**
 
+A query, which finds the cities in Germany.
+
 `SELECT DISTINCT ?item ?itemLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
   {
