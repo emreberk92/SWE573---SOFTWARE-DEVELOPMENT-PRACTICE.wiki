@@ -11,5 +11,5 @@
 | Task | Type of Work | Duration (h) |
 | ------------- | ------------- | -------------|
 | Modify the repository, issue list and wiki based on the learnings in the previous lesson | Update | 2 |
-| Create requirements for the desired application | Issues | 3 |
+| Create requirements for the desired application | Issues | 4 |
 | Add Week's progress report | Documentation | 0.5 |
