@@ -7,6 +7,8 @@ This is the repository, which will be used during Fall 2022 in the course SWE 57
 ## **The Content of the Project**
 
 The main objective is to create an application, which will save the posts created in social media platforms. This app will enable user to find the desired post even it is deleted. To create this app, the following aspects is covered:
-* Requirements with elicitation techniques
+* Requirements 
+* Elication questions
+* Mock-up design
 
 
