@@ -38,4 +38,4 @@
 | New requirements and elication questions added for the desired application | Issues | 1 |
 | Add Week's progress report | Documentation | 0.5 |
 | Develop the web application | Research | 20 |
-| Update Wiki & Upload the code | Documentation | 20 |
+| Update Wiki & Upload the code | Documentation | 1 |
