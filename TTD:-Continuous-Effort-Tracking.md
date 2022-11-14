@@ -39,3 +39,9 @@
 | Add Week's progress report | Documentation | 0.5 |
 | Develop the web application | Research | 20 |
 | Update Wiki & Upload the code | Documentation | 1 |
+
+## Week 6 (November 9 - November 15)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Check tutorial's for Django and Java Spring & Decide whether programming language needs to change | Research | 12 |
+Note: Based on the discussion in week 5's lecture, I checked some of the tutorials of Django and Java Spring as recommended. It seems that Django is easier for me to use and likely to fix the issues I have with local host. So, until next week's lecture the application will be developed using Django.
