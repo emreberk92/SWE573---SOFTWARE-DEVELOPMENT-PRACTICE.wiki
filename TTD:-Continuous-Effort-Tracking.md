@@ -46,3 +46,10 @@
 | Check tutorial's for Django and Java Spring & Decide whether programming language needs to change | Research | 12 |
 
 **Note**: Based on the discussion in week 5's lecture, I checked some of the tutorials of Django and Java Spring as recommended. It seems that Django is easier for me to use and likely to fix the issues I have with local host. So, until next week's lecture the application will be developed using Django.
+
+## Week 7 (November 16 - November 22)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Develop the web application via Django | Research | 10 |
+| Some research done to understand Bootstrap | Research | 1 |
+| Update Wiki & Upload the code | Documentation | 1 |
