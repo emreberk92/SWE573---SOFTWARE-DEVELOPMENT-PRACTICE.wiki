@@ -50,6 +50,13 @@
 ## Week 7 (November 16 - November 22)
 | Task | Type of Work | Duration (h) |
 | ------------- | ------------- | -------------|
-| Develop the web application via Django | Research | 10 |
+| Develop the web application via Django | Coding | 10 |
 | Some research done to understand Bootstrap | Research | 1 |
+| Update Wiki & Upload the code | Documentation | 1 |
+
+## Week 8 (November 23 - November 29)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Integrate Bootstrap into the code | Coding | 5 |
+| Improve the homepage and profile | Coding | 2 |
 | Update Wiki & Upload the code | Documentation | 1 |
