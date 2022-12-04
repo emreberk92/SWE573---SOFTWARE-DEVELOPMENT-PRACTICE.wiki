@@ -60,3 +60,11 @@
 | Integrate Bootstrap into the code | Coding | 5 |
 | Improve the homepage and profile | Coding | 2 |
 | Update Wiki & Upload the code | Documentation | 1 |
+
+## Week 9 (November 24 - December 6)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Implementation of fundemantal features (profile menu, sharing posts etc.) | Coding | 20 |
+| Improve login, register and homepage | Coding | 5 |
+| Dockerizing the code | Research & Coding | 4 |
+| Update Wiki & Upload the code | Documentation | 1 |
