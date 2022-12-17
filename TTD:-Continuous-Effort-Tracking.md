@@ -80,4 +80,4 @@
 | Task | Type of Work | Duration (h) |
 | ------------- | ------------- | -------------|
 | Fixing the problems during dockerization | Coding | 2 |
- 
+| Update Wiki & Upload the code | Documentation | 1 |
