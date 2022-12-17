@@ -76,7 +76,7 @@
 
 **Note**: Limited work due to the business trip
 
-## Week 10 (December 7 - December 13)
+## Week 11 (December 7 - December 13)
 | Task | Type of Work | Duration (h) |
 | ------------- | ------------- | -------------|
 | Fixing the problems during dockerization | Coding | 2 |
