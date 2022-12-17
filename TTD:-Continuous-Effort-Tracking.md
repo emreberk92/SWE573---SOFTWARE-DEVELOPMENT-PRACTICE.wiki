@@ -61,10 +61,23 @@
 | Improve the homepage and profile | Coding | 2 |
 | Update Wiki & Upload the code | Documentation | 1 |
 
-## Week 9 (November 24 - December 6)
+## Week 9 (November 30 - December 6)
 | Task | Type of Work | Duration (h) |
 | ------------- | ------------- | -------------|
 | Implementation of fundemantal features (profile menu, sharing posts etc.) | Coding | 20 |
 | Improve login, register and homepage | Coding | 5 |
 | Dockerizing the code | Research & Coding | 4 |
 | Update Wiki & Upload the code | Documentation | 1 |
+
+## Week 10 (December 7 - December 13)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Research how to dockerizing the code | Research | 2 |
+
+**Note**: Limited work due to the business trip
+
+## Week 10 (December 7 - December 13)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Fixing the problems during dockerization | Coding | 2 |
+ 
