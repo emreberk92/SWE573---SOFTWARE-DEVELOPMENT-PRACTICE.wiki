@@ -10,5 +10,6 @@ The main objective is to create an application, which will save the posts create
 * Requirements 
 * Elication questions
 * Mock-up design
+* Social Web Application with fundamental features
 
 
