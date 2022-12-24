@@ -93,3 +93,5 @@
 | ------------- | ------------- | -------------|
 | Implementation of remaining fundamental features | Coding | 15 |
 | Deployment in AWS | Deployment | 10 |
+| Update Wiki & Upload the code | Documentation | 2 |
+
