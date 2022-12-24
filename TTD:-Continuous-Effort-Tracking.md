@@ -81,3 +81,15 @@
 | ------------- | ------------- | -------------|
 | Fixing the problems during dockerization | Coding | 2 |
 | Update Wiki & Upload the code | Documentation | 1 |
+
+## Week 12 (December 7 - December 13)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Update Wiki & Upload the code | Documentation | 1 |
+| Deployment in AWS |  Research | 1 |
+
+## Week 13 (December 13 - December 19)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Implementation of remaining fundamental features | Coding | 15 |
+| Deployment in AWS | Deployment | 10 |
