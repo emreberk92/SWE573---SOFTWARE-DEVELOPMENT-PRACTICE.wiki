@@ -95,3 +95,10 @@
 | Deployment in AWS | Deployment | 10 |
 | Update Wiki & Upload the code | Documentation | 2 |
 
+## Week 14 (December 14 - December 26)
+| Task | Type of Work | Duration (h) |
+| ------------- | ------------- | -------------|
+| Implementation of remaining fundamental features (comment, search posts) | Coding | 15 |
+| Deployment in AWS | Deployment | 1 |
+| Update Wiki & Upload the code | Documentation | 2 |
+
