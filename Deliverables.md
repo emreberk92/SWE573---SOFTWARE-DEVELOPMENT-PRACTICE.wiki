@@ -1,1 +1,1 @@
-test
+Please click on [link to deliverables](https://github.com/emreberk92/SWE573---SOFTWARE-DEVELOPMENT-PRACTICE/tree/main/deliverables) to check the project report and 5 min demonstration link.
